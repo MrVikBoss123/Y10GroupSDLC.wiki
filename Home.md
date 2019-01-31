@@ -20,10 +20,10 @@ Create Game based on favoured User Story (.io concept).
 
 **Who Does What?**
 
-Krishna: Responsible for advising/overseeing team and Scrum Master, setting objectives and deadlines and helping Vikram with coding game
+Krishna: Responsible for advising/overseeing team and Scrum Master, setting objectives and deadlines and helping Vikram with coding game.
 
-Alek: Responsible for running daily meetings, ensuring goals are met from Vikram and Michael, updating team on what has been completed daily, and helping Michael to code website
+Alek: Responsible for running daily meetings, ensuring goals are met from Vikram and Michael, updating team on what has been completed daily, and helping Michael to code website.
 
 Vikram: Responsible for coding game, uploading photos/code to Github Repository and filling out Github Wiki
 
-Michael: Responsible for coding website
+Michael: Responsible for coding website.

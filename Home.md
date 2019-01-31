@@ -5,8 +5,11 @@ Agile Scrum 1:
 Roles Established:
 
 Krishna: Product Owner
+<br> 
 Alek: Scrum Master
+<br>
 Vikram: Game Coder
+<br>
 Michael: Website Coder
 
 Objectives: 
